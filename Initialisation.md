@@ -1,4 +1,4 @@
-If the application is being served by [zygo-server](github.com/bubblyworld/zygo-server) then this initialisation step is handler for you. Otherwise it is necessary to run these functions yourself before making use of the router.
+If the application is being served by [zygo-server](github.com/bubblyworld/zygo-server) then this initialisation step is handled for you. Otherwise it is necessary to run these functions yourself before making use of the router.
 
 * `zygo._setInitialState(state)`  
 Required. Sets the application state, `zygo.state` to the passed state object.
