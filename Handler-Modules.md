@@ -11,6 +11,7 @@ Causes the route running the handler to be redirected. Any further handlers in t
 
 An example of a handler file:
 ``` javascript
+// handlers/handler.js
 export default function(state, route) {
   let result = {
     component: 'app/eggman.jsx!',
