@@ -1,3 +1,5 @@
+When initialisation is done and dusted, you can control the router through the following three functions.
+
 * `zygo.route('route/path'[, requestHeaders])`  
 Matches the given route path with against the routes defined in `zygo.routes`. These can be initialised with `zygo._setRoutes`. If a route is matched, the route's handlers and run and the resolved component then rendered. If no route is matched, the router falls back to the `default` route. If this doesn't exist, an error is thrown.  
 <p>
