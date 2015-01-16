@@ -1,1 +1,1 @@
-See links on the right for the API specifics of each component in the Zygo Client.
+See links on the right for the specifics.
