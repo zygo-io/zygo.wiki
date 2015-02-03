@@ -5,7 +5,7 @@ An example of a component module:
 // app/component.jsx
 import React from 'react';
 
-default export React.createClass({
+export default React.createClass({
   render: function() {
     return (
       <div> 
